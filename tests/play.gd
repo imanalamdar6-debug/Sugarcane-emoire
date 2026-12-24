@@ -10,7 +10,14 @@ func tap(p):
 		var e = InputEventScreenTouch.new()
 		e.position = p
 		e.pressed = down
-		Input.parse_input_event(e)
+		if shots:
+			Input.parse_input_event(e)
+		else:
+			var click = InputEventMouseButton.new()
+			click.button_index = MOUSE_BUTTON_LEFT
+			click.position = p
+			click.pressed = down
+			root.push_input(click,true)
 		await process_frame
 		await process_frame
 

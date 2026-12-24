@@ -18,7 +18,7 @@ godot --headless --quit-after 120
 XDG_DATA_HOME="$(mktemp -d)" godot --headless -s tests/play.gd -- isolated
 ```
 
-Look for PASS and check the log for errors. Omit --headless on a desktop to capture frames in the isolated user data directory. The test injects touch events at 1280 × 720, advances simulation time, and reloads the configured main scene around sale and upgrade. Test saves use test.dat. Normal saves use user://farm.dat.
+Look for PASS and check the log for errors. Omit --headless on a desktop to capture frames in the isolated user data directory. The test injects touchscreen events on desktop and equivalent mouse clicks in headless mode at 1280 × 720, advances simulation time, and reloads the configured main scene around sale and upgrade. Test saves use test.dat. Normal saves use user://farm.dat.
 
 Configure Java and Android SDK paths in Editor Settings. This debug build used OpenJDK 21, Android platform-tools, build-tools 35.0.0 and the Godot 4.7.2 official android_debug.apk template. Use a local debug key outside the project. Non-Gradle export:
 
